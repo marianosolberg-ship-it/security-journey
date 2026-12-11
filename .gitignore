@@ -1,0 +1,8 @@
+.env
+*.pem
+*.key
+credentials
+.venv/
+*.pcap
+*keys.log
+privado/
